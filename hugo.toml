@@ -1,0 +1,9 @@
+baseURL = '/'
+languageCode = 'en-us'
+title = 'pinkpwny.club'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+[params]
+  description = 'arcticx — embedded systems vulnerability researcher. Security research, microcontrollers, software-defined radio, and CTF.'
+[markup.highlight]
+  noClasses = false

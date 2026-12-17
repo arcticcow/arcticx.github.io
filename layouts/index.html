@@ -1,0 +1,70 @@
+{{ define "main" }}
+<div class="home-stage">
+<canvas class="matrix-canvas" data-matrix aria-hidden="true"></canvas>
+<div class="landing-stage">
+<section class="interests" aria-labelledby="interests-title">
+  <h1 id="interests-title" class="interests-heading reveal">my interests</h1>
+  <div class="interest-grid">
+    <a class="interest-card reveal" href="{{ "/slow-hacking/" | relURL }}">
+      <span class="card-number">01 /</span>
+      <span class="card-icon" aria-hidden="true">∞</span>
+      <h3>Slow hacking</h3>
+      <p>keeping the hacker mindset alive in the age of AI</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="interest-card reveal" href="{{ "/hardware/" | relURL }}">
+      <span class="card-number">02 /</span>
+      <span class="card-icon" aria-hidden="true">⌁</span>
+      <h3>Hardware</h3>
+      <p>embedded systems security, ot/ics re/vr, fpga rev</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="interest-card reveal" href="{{ "/ctfs/" | relURL }}">
+      <span class="card-number">03 /</span>
+      <span class="card-icon" aria-hidden="true">&gt;_</span>
+      <h3>CTFs</h3>
+      <p>hw / pwn / misc</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="interest-card reveal" href="{{ "/feminism/" | relURL }}">
+      <span class="card-number">04 /</span>
+      <span class="card-icon" aria-hidden="true">♀</span>
+      <h3>Feminism</h3>
+      <p>esp. women in tech!</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+    <a class="interest-card reveal" href="{{ "/social-philosophy/" | relURL }}">
+      <span class="card-number">05 /</span>
+      <span class="card-icon" aria-hidden="true">✳</span>
+      <h3>Social philosophy</h3>
+      <p>op-eds and thought pieces</p>
+      <span class="card-arrow" aria-hidden="true">↗</span>
+    </a>
+  </div>
+</section>
+</div>
+<section class="highlights" aria-labelledby="highlights-title">
+<h2 id="highlights-title" class="highlights-heading reveal">highlights</h2>
+<div class="photo-grid">
+  <figure class="photo-feature reveal">
+    <div class="wicc-photo-crop">
+      <img src="{{ "wicc-dublin-2026-source.png" | relURL }}" width="1920" height="1080" alt="U.S. Women's Cyber Team posing together with an American flag at WICC Dublin 2026" loading="lazy">
+    </div>
+    <figcaption><a href="https://www.uscybergames.com/news/wicc2026" target="_blank" rel="noopener noreferrer">2nd place finish at WICC Dublin 2026</a></figcaption>
+  </figure>
+  <figure class="photo-feature reveal">
+    <div class="photo-crop"><img src="{{ "photos/infobahn-srdnlen-2026.jpg" | relURL }}" width="1600" height="1200" alt="Five Infobahn teammates at srdnlen CTF 2026" loading="lazy"></div>
+    <figcaption>srdnlen ctf 2026 with my main ctf team, Infobahn</figcaption>
+  </figure>
+  <figure class="photo-feature reveal">
+    <div class="photo-crop"><img src="{{ "photos/ecsc-malta-2025.jpg" | relURL }}" width="1600" height="1200" alt="Group of Maltese participants at ECSC 2025 holding a Malta flag" loading="lazy"></div>
+    <figcaption>Friendly Maltese Citizens at ECSC 2025</figcaption>
+  </figure>
+  <figure class="photo-feature reveal">
+    <div class="photo-crop"><img src="{{ "photos/districtcon-2026.jpg" | relURL }}" width="1200" height="1600" alt="Two people holding the Best Meme Target award at DistrictCon 2026" loading="lazy"></div>
+    <figcaption>Winning Best Meme Target for hacking Roller Coaster Tycoon with <a href="https://twitter.com/rdjgr" target="_blank" rel="noopener noreferrer">Rick de Jager</a> at Districtcon 2026</figcaption>
+  </figure>
+</div>
+</section>
+</div>
+{{ end }}

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<section class="inner-page">
+  <h1 class="page-title reveal">Writing<span class="name-period">.</span></h1>
+  <p class="page-lead reveal">Notes &amp; writeups.</p>
+  {{ with .Content }}<div class="prose reveal">{{ . }}</div>{{ end }}
+  <div class="entries reveal">
+    {{ range .RegularPages.ByDate.Reverse }}
+      <a class="entry" href="{{ .RelPermalink }}"><span>{{ .Title }}</span><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2, 2006" }}</time><span aria-hidden="true">↗</span></a>
+    {{ else }}
+      <div class="empty-note"><p>Nothing published yet.</p></div>
+    {{ end }}
+  </div>
+</section>
+{{ end }}

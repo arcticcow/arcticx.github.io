@@ -1,0 +1,8 @@
+{{ define "main" }}
+<article class="inner-page">
+  <h1 class="page-title reveal">{{ if eq .RelPermalink ("/whoami/" | relURL) }}About<span class="name-period">.</span>{{ else }}{{ .Title }}<span class="name-period">.</span>{{ end }}</h1>
+  {{ if eq .Section "posts" }}<p class="post-date reveal"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time></p>{{ end }}
+  <div class="prose reveal">{{ .Content }}</div>
+  <a class="back-link" href="{{ if eq .Section "posts" }}{{ "/posts/" | relURL }}{{ else }}{{ "/" | relURL }}{{ end }}">← {{ if eq .Section "posts" }}Back to writing{{ else }}Back home{{ end }}</a>
+</article>
+{{ end }}
